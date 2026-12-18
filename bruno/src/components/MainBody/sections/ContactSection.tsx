@@ -106,7 +106,7 @@ function ContactSection() {
 
       <div className={styles.contactGrid}>
         <div className={`${styles.contactCard} theme-card`}>
-          <h2 className={styles.contactCardTitle}>Sema  wantam  kwanza</h2>
+          <h2 className={styles.contactCardTitle}>Input  your infomation here:</h2>
           <form className={styles.contactForm} onSubmit={handleSubmit}>
             <input
               name="name"
